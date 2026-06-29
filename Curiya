@@ -1,0 +1,105 @@
+# Curiya Publishers Website
+
+1. Upload all files to GitHub.
+2. Go to Settings > Pages.
+3. Deploy from the main branch.
+4. Replace the placeholder anthology button link with your Google Form.
+5. Add your books and content anytime.
+
+Tagline:
+Curing Hearts Through Words.
+
+const obs=new IntersectionObserver(entries=>{
+entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('active');});
+});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+
+body{margin:0;font-family:Poppins,sans-serif;background:#FFF8E7;color:#46311d}
+header{position:sticky;top:0;background:#F8EBCF;display:flex;justify-content:space-between;align-items:center;padding:15px 8%;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.logo{width:70px}.logo-wrap{display:flex;align-items:center;gap:15px}
+nav a{text-decoration:none;color:#0d2a57;margin-left:20px;font-weight:600}
+.hero{padding:110px 10%;text-align:center}
+.hero h1{font-family:"Cormorant Garamond",serif;font-size:64px;color:#0d2a57}
+section{padding:70px 10%}
+h2{font-family:"Cormorant Garamond",serif;color:#0d2a57;font-size:42px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:25px}
+.card{background:#fff;border-radius:15px;padding:25px;box-shadow:0 8px 25px rgba(0,0,0,.08)}
+.btn{display:inline-block;background:#b8860b;color:#fff;padding:14px 28px;border-radius:30px;text-decoration:none}
+footer{text-align:center;background:#F2E3C6;padding:20px}
+.reveal{opacity:0;transform:translateY(30px);transition:all .8s}
+.reveal.active{opacity:1;transform:none}
+@media(max-width:768px){header{flex-direction:column}nav{margin-top:10px}.hero h1{font-size:42px}}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Curiya Publishers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<div class="logo-wrap">
+<img src="images/logo.png" class="logo" alt="Curiya Logo">
+<div>
+<h2>Curiya Publishers</h2>
+<p>Curing Hearts Through Words.</p>
+</div>
+</div>
+<nav>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#anthologies">Anthologies</a>
+<a href="#books">Books</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero reveal">
+<h1>Every Story Deserves To Be Heard.</h1>
+<p>We transform manuscripts into timeless books through thoughtful publishing, elegant design and passionate storytelling.</p>
+</section>
+
+<section id="about" class="reveal">
+<h2>About</h2>
+<p>Curiya Publishers is dedicated to nurturing writers and publishing meaningful stories. From first-time authors to experienced storytellers, we help transform ideas into professionally published books.</p>
+</section>
+
+<section id="services" class="reveal cards">
+<h2>Services</h2>
+<div class="grid">
+<div class="card"><h3>Publishing</h3><p>Professional publishing from manuscript to print.</p></div>
+<div class="card"><h3>Editing</h3><p>Careful editing and proofreading.</p></div>
+<div class="card"><h3>Design</h3><p>Premium cover and interior formatting.</p></div>
+</div>
+<p><a class="btn" href="#">Know More</a></p>
+</section>
+
+<section id="anthologies" class="reveal">
+<h2>Anthologies</h2>
+<p>Join our themed anthologies and publish alongside talented writers from around the world.</p>
+<p><a class="btn" href="#">Anthology Submission Form</a></p>
+</section>
+
+<section id="books" class="reveal cards">
+<h2>Books</h2>
+<div class="grid">
+<div class="card"><h3>Coming Soon</h3><p>Your next bestseller here.</p></div>
+<div class="card"><h3>Featured Release</h3><p>Replace with your latest title.</p></div>
+<div class="card"><h3>New Arrival</h3><p>Add your published books here.</p></div>
+</div>
+</section>
+
+<section id="contact" class="reveal">
+<h2>Contact</h2>
+<p>Have a manuscript or a question? We'd love to hear from you.</p>
+<p><a class="btn" href="mailto:curiyapublishers@gmail.com">Email Us</a></p>
+</section>
+
+<footer>© 2026 Curiya Publishers • Curing Hearts Through Words.</footer>
+<script src="script.js"></script>
+</body>
+</html>
